@@ -1,3 +1,6 @@
+# Odeseye Olawale Abdulrahim
+# 24/146706
+# Computer Science
 def compute_metrics(raw_text):
     """
     Analyzes the string and prints the stats.
