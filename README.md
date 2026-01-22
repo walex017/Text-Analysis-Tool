@@ -3,8 +3,9 @@ A simple string analysis program for counting words and vowels.
 
 ## 📄 Project Report (SDLC)
 
-**Student Name:** [Your Name]
-**Matric Number:** [Your Number]
+**Name:** Odeseye Olawale Abdulrahim
+**Matric Number:** 24/146706
+**Department:** Computer Science
 
 ### Phase 1: Requirements Analysis
 The objective is to create a tool that analyzes a user-provided sentence.
@@ -48,7 +49,7 @@ The program is contained in `text_analyzer.py` and runs in the command line wind
 
 ---
 
-## 🏃 How to Run
+## How to Run
 
 1.  Open your terminal/command prompt.
 2.  Type: `python text_analyzer.py`
